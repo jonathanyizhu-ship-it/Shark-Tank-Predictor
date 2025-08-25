@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Shark Tank Predictor</title>
+  </head>
+  <body>
+    <!-- Title -->
+    <div style="text-align:center; font-size:40px;">
+      Shark Tank Deals Predictor
+    </div>
+
+    <!-- Subtitle -->
+    <div style="text-align:center; font-size:28px; margin-top:100px;">
+      Input values below to predict how many deals your company will receive.
+    </div>
+
+    <!-- Input Form -->
+    <div style="text-align:center; margin-top:50px;">
+      <form action="/predict" method="POST">
+        <input type="number" name="market_value" placeholder="Market Value (USD)" required style="padding:10px; margin:10px; font-size:16px;"><br>
+        <input type="number" name="revenue" placeholder="Revenue (USD)" required style="padding:10px; margin:10px; font-size:16px;"><br>
+        <input type="number" name="profit" placeholder="Profit (USD)" required style="padding:10px; margin:10px; font-size:16px;"><br>
+        <input type="number" name="years_of_operation" placeholder="Years of Operation" required style="padding:10px; margin:10px; font-size:16px;"><br>
+        <input type="number" name="debt" placeholder="Debt (USD)" required style="padding:10px; margin:10px; font-size:16px;"><br>
+        <input type="number" name="sales" placeholder="Sales (USD)" required style="padding:10px; margin:10px; font-size:16px;"><br>
+        <button type="submit" style="padding:10px 20px; font-size:18px; cursor:pointer;">Predict</button>
+      </form>
+    </div>
+
+    <!-- Result Area -->
+    <div id="result" style="text-align:center; margin-top:30px; font-size:22px; color:rgb(2, 2, 188);">
+  {% if result %}
+    Predicted Deals: {{ result }}
+  {% endif %}
+</div>
+
+
+    
+    
+    
+ 
+  </body>
+</html>
